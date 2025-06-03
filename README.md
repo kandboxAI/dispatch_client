@@ -1,2 +1,2 @@
-# 快盒调度客户端
-这是使用[快盒调度](https://www.kuaihe.tech/zh)的客户端代码库 
+Kandbox Dispatch Client
+This is the client code repository for using Kandbox Dispatch[https://disp.kuaihe.tech/].

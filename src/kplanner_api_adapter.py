@@ -641,7 +641,7 @@ class KPlannerAPIAdapter:
     def create_team(self, team):
         self.try_sleep()
 
-        url = "{}/teams".format(self.service_url)
+        url = "{}/teams/".format(self.service_url)
  
         response = self.requests.post(
             url,
@@ -654,8 +654,7 @@ class KPlannerAPIAdapter:
         )
         # Convert JSON to dict and print
         try:
-            # print("updated team: ", response.json() )
-
+            # print("updated team: ", response.json())
             return response.json()
         except:
             print("Response: ", response.content)
